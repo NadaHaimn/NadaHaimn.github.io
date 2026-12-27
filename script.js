@@ -38,15 +38,15 @@ const PROJECTS = [
   },
   {
     name: "LLM Prompt Template Validator",
-    repo: "LLM-prompet-templete-validator",
-    url: "https://github.com/NadaHaimn/LLM-prompet-templete-validator",
-    demo: null,
+    repo: "LLM-prompt-template-validator",
+    url: "https://github.com/NadaHaimn/LLM-prompt-template-validator",
+    demo: "https://llm-prompt-template-validator-4cgm56tledcixd64t2cejw.streamlit.app/",
     category: "GenAI & NLP",
     language: "Python",
-    featured: false,
+    featured: true,
     description:
-      "Lightweight Python tool that parses and validates prompt templates, ensuring accurate placeholder syntax and structure for generative LLM workflows.",
-    tags: ["LLMs", "Prompt Engineering", "Python", "Validation"]
+      "Lightweight Python lexer/parser that validates generative LLM prompt templates and placeholder syntax, with matching Streamlit web and Tkinter desktop GUIs.",
+    tags: ["LLMs", "Prompt Engineering", "Streamlit", "Tkinter"]
   },
   {
     name: "Designing LLM Apps Exercises",
@@ -256,13 +256,13 @@ const PROJECTS = [
     name: "Wuzzuf Job Listings Scraper",
     repo: "Wuzzuf-web-scraping",
     url: "https://github.com/NadaHaimn/Wuzzuf-web-scraping",
-    demo: null,
+    demo: "https://wuzzuf-web-scraping-vankoe2pqnsywrcqh8ypt9.streamlit.app/",
     category: "Web Scraping & CS",
     language: "Python",
-    featured: false,
+    featured: true,
     description:
-      "Automated Python web scraper for extracting structured job listings and market data from Wuzzuf.",
-    tags: ["Web Scraping", "Python", "Data Collection"]
+      "Automated Python web scraper and interactive Streamlit app for scraping, filtering, visualizing, and exporting Wuzzuf job listings to CSV.",
+    tags: ["Web Scraping", "Python", "Streamlit", "Data Collection"]
   },
   {
     name: "LeetCode Problem Solving",
