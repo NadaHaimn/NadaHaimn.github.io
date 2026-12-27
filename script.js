@@ -124,13 +124,13 @@ const PROJECTS = [
     name: "Brain Tumor Classification",
     repo: "Brain-tumor-classification",
     url: "https://github.com/NadaHaimn/Brain-tumor-classification",
-    demo: null,
+    demo: "https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/",
     category: "Computer Vision",
-    language: "Jupyter Notebook",
-    featured: false,
+    language: "Python / Notebook",
+    featured: true,
     description:
-      "Deep learning medical imaging pipeline for classifying brain tumors from MRI scans.",
-    tags: ["Deep Learning", "Medical AI", "CNN"]
+      "Deep learning medical imaging pipeline for classifying brain tumors from MRI scans, deployed as an interactive Streamlit web app.",
+    tags: ["Deep Learning", "Medical AI", "CNN", "Streamlit"]
   },
   {
     name: "Text-to-Avatar",
@@ -464,6 +464,10 @@ searchInput.addEventListener("input", (e) => {
 
 // Init
 statTotal.textContent = PROJECTS.length;
+const statDemos = document.getElementById("stat-demos");
+if (statDemos) {
+  statDemos.textContent = PROJECTS.filter((p) => p.demo).length;
+}
 document.getElementById("year").textContent = new Date().getFullYear();
 renderFeatured();
 renderFilters();
