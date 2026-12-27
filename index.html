@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nada Haimn — AI & Machine Learning Engineer</title>
+  <meta name="description" content="Portfolio of Nada Haimn — AI & Machine Learning Engineer specializing in NLP, Generative AI, Computer Vision, and Data Science." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Nada<span class="accent">.ai</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#demos">Live Demos</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+        <a href="https://github.com/NadaHaimn" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse"></span>
+            Open to AI / ML Collaborations &amp; Opportunities
+          </div>
+          <h1>Hi, I'm <span class="gradient-text">Nada Haimn</span></h1>
+          <p class="hero-role">
+            AI &amp; Machine Learning Engineer &middot; <span id="typed-role" class="mono accent">NLP &amp; Generative AI</span>
+          </p>
+          <p class="hero-bio">
+            Computer Science student from Beni Suef, Egypt, building intelligent applications across
+            <strong>Natural Language Processing</strong>, <strong>Generative AI (RAG &amp; LLMs)</strong>,
+            <strong>Computer Vision</strong>, and end-to-end <strong>Machine Learning</strong> deployments.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#demos" class="btn btn-primary">Try Live Demos</a>
+            <a href="#projects" class="btn btn-secondary">Explore All Projects</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-value" id="stat-total">25+</span>
+              <span class="stat-label">Public Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">2</span>
+              <span class="stat-label">Live ML Demos</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">NLP &middot; CV</span>
+              <span class="stat-label">Core Focus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <img
+              src="https://avatars.githubusercontent.com/u/116721511?v=4"
+              alt="Nada Haimn"
+              class="avatar-img"
+            />
+            <div class="code-card">
+              <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="code-title">nada_haimn.py</span>
+              </div>
+              <pre><code><span class="kw">class</span> <span class="cls">NadaHaimn</span>:
+    focus = <span class="str">"AI Engineering"</span>
+    stack = [<span class="str">"Python"</span>, <span class="str">"TensorFlow"</span>, <span class="str">"FastAPI"</span>]
+    domains = [
+        <span class="str">"NLP &amp; Generative AI"</span>,
+        <span class="str">"Computer Vision"</span>,
+        <span class="str">"Machine Learning"</span>,
+    ]</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Live Demos -->
+    <section id="demos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interactive Apps</span>
+            <h2>Featured Live Demos</h2>
+          </div>
+          <p class="section-sub">Deployed Streamlit ML web applications you can test right now in your browser.</p>
+        </div>
+
+        <div id="featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- All Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">GitHub Portfolio</span>
+            <h2>Projects</h2>
+          </div>
+          <p class="section-sub">Filter by domain or search across my repositories.</p>
+        </div>
+
+        <div class="controls-bar">
+          <div id="filter-pills" class="filter-pills" role="tablist" aria-label="Project categories"></div>
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="project-search"
+              placeholder="Search projects, tags, or tech..."
+              aria-label="Search projects"
+            />
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+        <p id="empty-state" class="empty-state hidden">No projects match your filter. Try a different keyword or category.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Toolkit</span>
+            <h2>Tech Stack &amp; Specializations</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Programming &amp; ML</h3>
+            <div class="tag-list">
+              <span>Python</span><span>TensorFlow</span><span>Scikit-learn</span>
+              <span>FastAPI</span><span>Streamlit</span><span>C++</span><span>Java</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>AI Specializations</h3>
+            <div class="tag-list">
+              <span>NLP</span><span>Generative AI</span><span>LLMs &amp; RAG</span>
+              <span>Computer Vision</span><span>Deep Learning</span><span>Machine Learning</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Data Science &amp; Viz</h3>
+            <div class="tag-list">
+              <span>Pandas</span><span>NumPy</span><span>Matplotlib</span>
+              <span>Seaborn</span><span>Jupyter</span><span>TF-IDF</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Cloud, DevOps &amp; Data</h3>
+            <div class="tag-list">
+              <span>AWS</span><span>Docker</span><span>Git &amp; GitHub</span>
+              <span>PostgreSQL</span><span>MongoDB</span><span>SQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-box">
+          <div>
+            <span class="eyebrow">About Me</span>
+            <h2>Turning Complex Problems Into Practical AI</h2>
+            <p>
+              I'm a Computer Science student passionate about building real-world AI systems—from
+              <strong>Retrieval-Augmented Generation (RAG)</strong> pipelines for education and
+              <strong>Arabic Sign Language</strong> recognition models to deployed predictive ML apps.
+            </p>
+            <p>
+              Currently diving deeper into <strong>Large Language Models (LLMs)</strong>,
+              <strong>Computer Vision</strong>, and <strong>MLOps</strong>.
+            </p>
+          </div>
+          <ul class="about-highlights">
+            <li><strong>Location:</strong> Beni Suef, Egypt</li>
+            <li><strong>Focus:</strong> AI Engineering, NLP, GenAI &amp; Computer Vision</li>
+            <li><strong>Interests:</strong> End-to-end ML apps, RAG systems, Sign Language AI</li>
+            <li><strong>Collaboration:</strong> Open to AI/ML projects &amp; research</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <span class="eyebrow">Let's Connect</span>
+          <h2>Have an AI/ML project or opportunity in mind?</h2>
+          <p>Feel free to reach out—I'd love to collaborate and chat about intelligent applications.</p>
+          <div class="contact-links">
+            <a href="mailto:nadahaimn2170@gmail.com" class="btn btn-primary">Email Me</a>
+            <a href="https://www.linkedin.com/in/nadahaimn" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+            <a href="https://github.com/NadaHaimn" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Nada Haimn. Hosted on GitHub Pages.</p>
+      <p class="muted">"The best way to predict the future is to create it."</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
