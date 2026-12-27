@@ -74,15 +74,15 @@ const PROJECTS = [
   },
   {
     name: "Intelligent Movie Recommendation System",
-    repo: "Move-recommendation-system",
-    url: "https://github.com/NadaHaimn/Move-recommendation-system",
-    demo: null,
+    repo: "Movie-recommendation-system",
+    url: "https://github.com/NadaHaimn/Movie-recommendation-system",
+    demo: "https://movie-recommendation-system-cmqvvjku3p3fqfscvmwgaa.streamlit.app/",
     category: "GenAI & NLP",
-    language: "Jupyter Notebook",
-    featured: false,
+    language: "Python / Notebook",
+    featured: true,
     description:
-      "Content-based recommendation engine analyzing movie metadata with TF-IDF vectorization and cosine similarity to suggest semantically similar films.",
-    tags: ["NLP", "TF-IDF", "Cosine Similarity", "RecSys"]
+      "Content-based recommendation engine analyzing movie metadata with TF-IDF vectorization and cosine similarity to suggest semantically similar films, deployed as a live Streamlit app.",
+    tags: ["NLP", "TF-IDF", "Cosine Similarity", "RecSys", "Streamlit"]
   },
   {
     name: "Arabic Sign-to-Text API",
