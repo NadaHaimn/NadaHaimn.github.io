@@ -85,16 +85,16 @@ const PROJECTS = [
     tags: ["NLP", "TF-IDF", "Cosine Similarity", "Streamlit"]
   },
   {
-    name: "Arabic Sign-to-Text API",
+    name: "Arabic Sign-to-Text (ArSL)",
     repo: "sign-to-text",
     url: "https://github.com/NadaHaimn/sign-to-text",
-    demo: null,
+    demo: "https://huggingface.co/spaces/NadaHaimn/arabic-sign-to-text",
     category: "Computer Vision",
-    language: "Python / FastAPI",
-    featured: false,
+    language: "Python / Keras",
+    featured: true,
     description:
-      "FastAPI inference service that accepts video uploads, extracts and preprocesses frames, and predicts Arabic Sign Language gestures using a Keras deep learning model.",
-    tags: ["Computer Vision", "FastAPI", "Keras", "Arabic Sign Language"]
+      "Arabic Sign Language video-to-text deep learning system using MediaPipe landmarks, OpenCV, and TensorFlow/Keras, deployed live on Hugging Face Spaces with Gradio + FastAPI.",
+    tags: ["Computer Vision", "MediaPipe", "Keras", "Hugging Face"]
   },
   {
     name: "ArSL AST-GCN",
