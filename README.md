@@ -3,7 +3,8 @@
 Personal portfolio website for **Nada Haimn** — AI & Machine Learning Engineer, built with pure HTML, CSS, and JavaScript for instant GitHub Pages hosting.
 
 ## Highlights
-- **Featured Live Demos** linking directly to 9 deployed Streamlit & Hugging Face Spaces apps:
+- **Featured Live Demos** linking directly to 10 deployed Streamlit & Hugging Face Spaces apps:
+  - [Arabic Sign-to-Text (HF Space)](https://huggingface.co/spaces/NadaHaimn/arabic-sign-to-text)
   - [Diabetes Prediction](https://diabetes-prediction-ij2qs6ngm98slppvqgxc2j.streamlit.app/)
   - [Telco Customer Churn Prediction](https://churn-prediction-pfwxf75twhyujfnaeopbqh.streamlit.app/)
   - [Brain Tumor Classification](https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/)
