@@ -64,13 +64,13 @@ const PROJECTS = [
     name: "IEEE Beni Suef AI Chatbot",
     repo: "IEEE-AI-Chatbot",
     url: "https://github.com/NadaHaimn/IEEE-AI-Chatbot",
-    demo: null,
+    demo: "https://huggingface.co/spaces/yousefkoriem/ieee-ai-chatbot",
     category: "GenAI & NLP",
     language: "Python",
-    featured: false,
+    featured: true,
     description:
-      "Knowledge-based AI chatbot designed to answer questions about the IEEE Beni Suef Student Branch.",
-    tags: ["Chatbot", "NLP", "Knowledge Base"]
+      "Knowledge-based AI chatbot answering questions about the IEEE Beni Suef Student Branch, deployed live on Hugging Face Spaces.",
+    tags: ["Chatbot", "NLP", "Knowledge Base", "Hugging Face"]
   },
   {
     name: "Intelligent Movie Recommendation System",
@@ -81,8 +81,8 @@ const PROJECTS = [
     language: "Python / Notebook",
     featured: true,
     description:
-      "Content-based recommendation engine analyzing movie metadata with TF-IDF vectorization and cosine similarity to suggest semantically similar films, deployed as a live Streamlit app.",
-    tags: ["NLP", "TF-IDF", "Cosine Similarity", "RecSys", "Streamlit"]
+      "Content-based recommendation engine using TF-IDF vectorization, cosine similarity, and TMDb API posters/trailers, deployed as a live Streamlit app.",
+    tags: ["NLP", "TF-IDF", "Cosine Similarity", "Streamlit"]
   },
   {
     name: "Arabic Sign-to-Text API",
@@ -196,13 +196,13 @@ const PROJECTS = [
     name: "GA Visualizer — 10-Algorithm Suite",
     repo: "Genetic_Algorithm",
     url: "https://github.com/NadaHaimn/Genetic_Algorithm",
-    demo: null,
+    demo: "https://geneticalgorithm-xk2iv2cvvcv7uhkubwga4h.streamlit.app/",
     category: "Machine Learning",
     language: "Python",
-    featured: false,
+    featured: true,
     description:
-      "Interactive animated visualization suite for 10 Genetic Algorithm and evolutionary optimization problems built with Python and Matplotlib.",
-    tags: ["Genetic Algorithms", "Optimization", "Matplotlib"]
+      "Interactive animated visualization suite for 10 Genetic Algorithm & evolutionary optimization problems (TSP, VRP, N-Queens, Knapsack, PSO & more) on web and desktop.",
+    tags: ["Genetic Algorithms", "Optimization", "Streamlit", "Matplotlib"]
   },
   {
     name: "FastAPI Social Media REST API",
@@ -244,13 +244,13 @@ const PROJECTS = [
     name: "YallaKora Match Scraper",
     repo: "yallakora-match-scraper",
     url: "https://github.com/NadaHaimn/yallakora-match-scraper",
-    demo: null,
+    demo: "https://yallakora-match-scraper-yd3s3lid4e2zqz3yqpg5mr.streamlit.app/",
     category: "Web Scraping & CS",
     language: "Python",
-    featured: false,
+    featured: true,
     description:
-      "Python web scraper collecting football match details (teams, scores, times, championships) by date from YallaKora and exporting to CSV.",
-    tags: ["Web Scraping", "Python", "CSV"]
+      "Python web scraper and Streamlit app collecting football match details (teams, scores, times, championships) by date from YallaKora with Arabic-ready CSV export.",
+    tags: ["Web Scraping", "Python", "Streamlit", "CSV"]
   },
   {
     name: "Wuzzuf Job Listings Scraper",
@@ -337,10 +337,13 @@ const statTotal = document.getElementById("stat-total");
 function renderFeatured() {
   const featured = PROJECTS.filter((p) => p.featured);
   featuredGrid.innerHTML = featured
-    .map(
-      (p) => `
+    .map((p) => {
+      const badgeLabel = p.demo && p.demo.includes("huggingface.co")
+        ? "● Live HF Space"
+        : "● Live Streamlit Demo";
+      return `
       <article class="featured-card">
-        <span class="live-badge">● Live Streamlit Demo</span>
+        <span class="live-badge">${badgeLabel}</span>
         <h3>${p.name}</h3>
         <p>${p.description}</p>
         <div class="tag-list">
@@ -351,8 +354,8 @@ function renderFeatured() {
           <a href="${p.url}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View Code</a>
         </div>
       </article>
-    `
-    )
+    `;
+    })
     .join("");
 }
 
