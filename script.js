@@ -1,0 +1,470 @@
+// Portfolio data scraped from https://github.com/NadaHaimn
+const PROJECTS = [
+  {
+    name: "Diabetes Prediction App",
+    repo: "Diabetes-prediction",
+    url: "https://github.com/NadaHaimn/Diabetes-prediction",
+    demo: "https://diabetes-prediction-ij2qs6ngm98slppvqgxc2j.streamlit.app/",
+    category: "Machine Learning",
+    language: "Python / Notebook",
+    featured: true,
+    description:
+      "End-to-end diabetes risk prediction using Logistic Regression with anomaly handling, outlier removal, EDA visualizations, and a live Streamlit web app.",
+    tags: ["Logistic Regression", "Scikit-learn", "Streamlit", "Healthcare ML"]
+  },
+  {
+    name: "Telco Customer Churn Prediction",
+    repo: "churn-prediction",
+    url: "https://github.com/NadaHaimn/churn-prediction",
+    demo: "https://churn-prediction-pfwxf75twhyujfnaeopbqh.streamlit.app/",
+    category: "Machine Learning",
+    language: "Python / Notebook",
+    featured: true,
+    description:
+      "Customer churn classifier comparing Decision Tree, XGBoost, and Random Forest (81.2% accuracy) on Telco customer data, deployed as an interactive Streamlit app.",
+    tags: ["Random Forest", "XGBoost", "Scikit-learn", "Streamlit"]
+  },
+  {
+    name: "Educational RAG Application",
+    repo: "RAG-application",
+    url: "https://github.com/NadaHaimn/RAG-application",
+    demo: null,
+    category: "GenAI & NLP",
+    language: "Python",
+    featured: false,
+    description:
+      "Retrieval-Augmented Generation (RAG) pipeline for educational platforms that grounds answers strictly in uploaded study materials using Gemini and Cohere.",
+    tags: ["RAG", "Gemini", "Cohere", "LLMs", "EdTech"]
+  },
+  {
+    name: "LLM Prompt Template Validator",
+    repo: "LLM-prompet-templete-validator",
+    url: "https://github.com/NadaHaimn/LLM-prompet-templete-validator",
+    demo: null,
+    category: "GenAI & NLP",
+    language: "Python",
+    featured: false,
+    description:
+      "Lightweight Python tool that parses and validates prompt templates, ensuring accurate placeholder syntax and structure for generative LLM workflows.",
+    tags: ["LLMs", "Prompt Engineering", "Python", "Validation"]
+  },
+  {
+    name: "Designing LLM Apps Exercises",
+    repo: "Designing-llm-apps-exercises",
+    url: "https://github.com/NadaHaimn/Designing-llm-apps-exercises",
+    demo: null,
+    category: "GenAI & NLP",
+    language: "Jupyter Notebook",
+    featured: false,
+    description:
+      "Hands-on implementations covering prompt engineering, RAG, tool calling, AI agents, and evaluation inspired by Designing Large Language Model Applications.",
+    tags: ["LLMs", "Agents", "RAG", "Evaluation"]
+  },
+  {
+    name: "IEEE Beni Suef AI Chatbot",
+    repo: "IEEE-AI-Chatbot",
+    url: "https://github.com/NadaHaimn/IEEE-AI-Chatbot",
+    demo: null,
+    category: "GenAI & NLP",
+    language: "Python",
+    featured: false,
+    description:
+      "Knowledge-based AI chatbot designed to answer questions about the IEEE Beni Suef Student Branch.",
+    tags: ["Chatbot", "NLP", "Knowledge Base"]
+  },
+  {
+    name: "Intelligent Movie Recommendation System",
+    repo: "Move-recommendation-system",
+    url: "https://github.com/NadaHaimn/Move-recommendation-system",
+    demo: null,
+    category: "GenAI & NLP",
+    language: "Jupyter Notebook",
+    featured: false,
+    description:
+      "Content-based recommendation engine analyzing movie metadata with TF-IDF vectorization and cosine similarity to suggest semantically similar films.",
+    tags: ["NLP", "TF-IDF", "Cosine Similarity", "RecSys"]
+  },
+  {
+    name: "Arabic Sign-to-Text API",
+    repo: "sign-to-text",
+    url: "https://github.com/NadaHaimn/sign-to-text",
+    demo: null,
+    category: "Computer Vision",
+    language: "Python / FastAPI",
+    featured: false,
+    description:
+      "FastAPI inference service that accepts video uploads, extracts and preprocesses frames, and predicts Arabic Sign Language gestures using a Keras deep learning model.",
+    tags: ["Computer Vision", "FastAPI", "Keras", "Arabic Sign Language"]
+  },
+  {
+    name: "ArSL AST-GCN",
+    repo: "Arsl-ASTGCN",
+    url: "https://github.com/NadaHaimn/Arsl-ASTGCN",
+    demo: null,
+    category: "Computer Vision",
+    language: "Python",
+    featured: false,
+    description:
+      "Arabic Sign Language recognition research implementation leveraging Attention-based Spatial-Temporal Graph Convolutional Networks (AST-GCN).",
+    tags: ["Deep Learning", "GCN", "Sign Language", "Computer Vision"]
+  },
+  {
+    name: "Inkjet Print Fault Troubleshooter",
+    repo: "injekt_troubleshooter_app",
+    url: "https://github.com/NadaHaimn/injekt_troubleshooter_app",
+    demo: null,
+    category: "Computer Vision",
+    language: "Python",
+    featured: false,
+    description:
+      "AI-powered system using Transfer Learning to detect and diagnose inkjet printing faults from output images and suggest root causes and fixes.",
+    tags: ["Transfer Learning", "Computer Vision", "Diagnostics"]
+  },
+  {
+    name: "Brain Tumor Classification",
+    repo: "Brain-tumor-classification",
+    url: "https://github.com/NadaHaimn/Brain-tumor-classification",
+    demo: null,
+    category: "Computer Vision",
+    language: "Jupyter Notebook",
+    featured: false,
+    description:
+      "Deep learning medical imaging pipeline for classifying brain tumors from MRI scans.",
+    tags: ["Deep Learning", "Medical AI", "CNN"]
+  },
+  {
+    name: "Text-to-Avatar",
+    repo: "text-to-avatar",
+    url: "https://github.com/NadaHaimn/text-to-avatar",
+    demo: null,
+    category: "Computer Vision",
+    language: "JavaScript",
+    featured: false,
+    description:
+      "Web-based text-to-avatar interface for translating text into visual avatar animations.",
+    tags: ["JavaScript", "Avatar", "Accessibility"]
+  },
+  {
+    name: "Image Filter Desktop App",
+    repo: "Image-filter-app",
+    url: "https://github.com/NadaHaimn/Image-filter-app",
+    demo: null,
+    category: "Computer Vision",
+    language: "Python",
+    featured: false,
+    description:
+      "Python desktop application for real-time image loading, custom filtering, and geometric transformations built from first principles.",
+    tags: ["Image Processing", "Python", "Desktop App"]
+  },
+  {
+    name: "Heart Disease Classification",
+    repo: "Heart_disease_classification",
+    url: "https://github.com/NadaHaimn/Heart_disease_classification",
+    demo: null,
+    category: "Machine Learning",
+    language: "Python",
+    featured: false,
+    description:
+      "Supervised machine learning pipeline for predicting heart disease risk from clinical features.",
+    tags: ["Classification", "Healthcare ML", "Scikit-learn"]
+  },
+  {
+    name: "Neural Network From Scratch",
+    repo: "NN-From-scratch",
+    url: "https://github.com/NadaHaimn/NN-From-scratch",
+    demo: null,
+    category: "Machine Learning",
+    language: "Jupyter Notebook",
+    featured: false,
+    description:
+      "Pure Python & NumPy implementation of neural network forward propagation, backpropagation, and gradient updates without deep learning frameworks.",
+    tags: ["Deep Learning", "NumPy", "From Scratch"]
+  },
+  {
+    name: "Linear Regression From Scratch",
+    repo: "From-scratch-LinearR",
+    url: "https://github.com/NadaHaimn/From-scratch-LinearR",
+    demo: null,
+    category: "Machine Learning",
+    language: "Jupyter Notebook",
+    featured: false,
+    description:
+      "Clean implementation of linear regression using Python and gradient descent from scratch.",
+    tags: ["Machine Learning", "Gradient Descent", "Python"]
+  },
+  {
+    name: "GA Visualizer — 10-Algorithm Suite",
+    repo: "Genetic_Algorithm",
+    url: "https://github.com/NadaHaimn/Genetic_Algorithm",
+    demo: null,
+    category: "Machine Learning",
+    language: "Python",
+    featured: false,
+    description:
+      "Interactive animated visualization suite for 10 Genetic Algorithm and evolutionary optimization problems built with Python and Matplotlib.",
+    tags: ["Genetic Algorithms", "Optimization", "Matplotlib"]
+  },
+  {
+    name: "FastAPI Social Media REST API",
+    repo: "Fastapi-social-media-app",
+    url: "https://github.com/NadaHaimn/Fastapi-social-media-app",
+    demo: null,
+    category: "Backend & Tools",
+    language: "Python",
+    featured: false,
+    description:
+      "RESTful social media backend built with FastAPI supporting user accounts, authentication, post CRUD operations, and voting.",
+    tags: ["FastAPI", "REST API", "PostgreSQL", "Backend"]
+  },
+  {
+    name: "Tarjman",
+    repo: "Tarjman",
+    url: "https://github.com/NadaHaimn/Tarjman",
+    demo: null,
+    category: "Backend & Tools",
+    language: "Python",
+    featured: false,
+    description:
+      "Python translation and language assistance project focused on accessible communication.",
+    tags: ["Python", "Translation", "Accessibility"]
+  },
+  {
+    name: "Eshara",
+    repo: "Eshara",
+    url: "https://github.com/NadaHaimn/Eshara",
+    demo: null,
+    category: "Computer Vision",
+    language: "AI / Sign Language",
+    featured: false,
+    description:
+      "Sign language communication initiative bridging Arabic Sign Language and digital accessibility.",
+    tags: ["Sign Language", "Accessibility", "AI"]
+  },
+  {
+    name: "YallaKora Match Scraper",
+    repo: "yallakora-match-scraper",
+    url: "https://github.com/NadaHaimn/yallakora-match-scraper",
+    demo: null,
+    category: "Web Scraping & CS",
+    language: "Python",
+    featured: false,
+    description:
+      "Python web scraper collecting football match details (teams, scores, times, championships) by date from YallaKora and exporting to CSV.",
+    tags: ["Web Scraping", "Python", "CSV"]
+  },
+  {
+    name: "Wuzzuf Job Listings Scraper",
+    repo: "Wuzzuf-web-scraping",
+    url: "https://github.com/NadaHaimn/Wuzzuf-web-scraping",
+    demo: null,
+    category: "Web Scraping & CS",
+    language: "Python",
+    featured: false,
+    description:
+      "Automated Python web scraper for extracting structured job listings and market data from Wuzzuf.",
+    tags: ["Web Scraping", "Python", "Data Collection"]
+  },
+  {
+    name: "LeetCode Problem Solving",
+    repo: "LeetCode-Problem-Solving",
+    url: "https://github.com/NadaHaimn/LeetCode-Problem-Solving",
+    demo: null,
+    category: "Web Scraping & CS",
+    language: "Python",
+    featured: false,
+    description:
+      "Curated solutions to LeetCode data structures and algorithms problems in Python3 for AI and software engineering.",
+    tags: ["DSA", "Algorithms", "Python3"]
+  },
+  {
+    name: "Village Scenery OpenGL",
+    repo: "Village-scenary-openGL",
+    url: "https://github.com/NadaHaimn/Village-scenary-openGL",
+    demo: null,
+    category: "Web Scraping & CS",
+    language: "C++",
+    featured: false,
+    description:
+      "Interactive C++ OpenGL computer graphics scene demonstrating core rendering, lighting, and geometric modeling concepts.",
+    tags: ["C++", "OpenGL", "Computer Graphics"]
+  },
+  {
+    name: "Parallel Computation",
+    repo: "Parallel-Computation",
+    url: "https://github.com/NadaHaimn/Parallel-Computation",
+    demo: null,
+    category: "Web Scraping & CS",
+    language: "Java",
+    featured: false,
+    description:
+      "Multithreading and parallel computation algorithms implemented in Java.",
+    tags: ["Java", "Concurrency", "Parallelism"]
+  },
+  {
+    name: "XO Game (OOP)",
+    repo: "XO-Game",
+    url: "https://github.com/NadaHaimn/XO-Game",
+    demo: null,
+    category: "Web Scraping & CS",
+    language: "Python",
+    featured: false,
+    description:
+      "Classic Tic-Tac-Toe (XO) game implemented with clean Object-Oriented Programming principles in Python.",
+    tags: ["Python", "OOP", "Game"]
+  }
+];
+
+const CATEGORIES = [
+  "All",
+  "Live Demos",
+  "GenAI & NLP",
+  "Computer Vision",
+  "Machine Learning",
+  "Backend & Tools",
+  "Web Scraping & CS"
+];
+
+let activeCategory = "All";
+let searchQuery = "";
+
+const featuredGrid = document.getElementById("featured-grid");
+const projectsGrid = document.getElementById("projects-grid");
+const filterPills = document.getElementById("filter-pills");
+const searchInput = document.getElementById("project-search");
+const emptyState = document.getElementById("empty-state");
+const statTotal = document.getElementById("stat-total");
+
+function renderFeatured() {
+  const featured = PROJECTS.filter((p) => p.featured);
+  featuredGrid.innerHTML = featured
+    .map(
+      (p) => `
+      <article class="featured-card">
+        <span class="live-badge">● Live Streamlit Demo</span>
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <div class="tag-list">
+          ${p.tags.map((t) => `<span>${t}</span>`).join("")}
+        </div>
+        <div class="card-actions">
+          <a href="${p.demo}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Launch Live Demo ↗</a>
+          <a href="${p.url}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View Code</a>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+}
+
+function renderFilters() {
+  filterPills.innerHTML = CATEGORIES.map(
+    (cat) => `
+      <button
+        class="pill ${cat === activeCategory ? "active" : ""}"
+        data-category="${cat}"
+        role="tab"
+        aria-selected="${cat === activeCategory}"
+      >
+        ${cat}
+      </button>
+    `
+  ).join("");
+
+  filterPills.querySelectorAll(".pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeCategory = btn.dataset.category;
+      renderFilters();
+      renderProjects();
+    });
+  });
+}
+
+function renderProjects() {
+  const q = searchQuery.trim().toLowerCase();
+  const filtered = PROJECTS.filter((p) => {
+    const matchesCategory =
+      activeCategory === "All"
+        ? true
+        : activeCategory === "Live Demos"
+        ? Boolean(p.demo)
+        : p.category === activeCategory;
+
+    const haystack = `${p.name} ${p.repo} ${p.description} ${p.language} ${p.tags.join(" ")}`.toLowerCase();
+    const matchesSearch = !q || haystack.includes(q);
+    return matchesCategory && matchesSearch;
+  });
+
+  if (filtered.length === 0) {
+    projectsGrid.innerHTML = "";
+    emptyState.classList.remove("hidden");
+    return;
+  }
+
+  emptyState.classList.add("hidden");
+  projectsGrid.innerHTML = filtered
+    .map(
+      (p) => `
+      <article class="project-card">
+        <div class="card-top">
+          <span class="cat-badge">${p.category}</span>
+          <span class="lang-label">${p.language}</span>
+        </div>
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <div class="tag-list">
+          ${p.tags.map((t) => `<span>${t}</span>`).join("")}
+        </div>
+        <div class="card-actions">
+          ${
+            p.demo
+              ? `<a href="${p.demo}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Live Demo ↗</a>`
+              : ""
+          }
+          <a href="${p.url}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">GitHub ↗</a>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+}
+
+// Theme toggle
+const themeToggle = document.getElementById("theme-toggle");
+const themeIcon = document.getElementById("theme-icon");
+const savedTheme = localStorage.getItem("theme") || "dark";
+document.documentElement.setAttribute("data-theme", savedTheme);
+themeIcon.textContent = savedTheme === "dark" ? "☀️" : "🌙";
+
+themeToggle.addEventListener("click", () => {
+  const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", next);
+  localStorage.setItem("theme", next);
+  themeIcon.textContent = next === "dark" ? "☀️" : "🌙";
+});
+
+// Subtle cycling role subtitle
+const roles = [
+  "NLP & Generative AI",
+  "Computer Vision & Deep Learning",
+  "End-to-End Machine Learning",
+  "LLMs & RAG Systems"
+];
+const typedRole = document.getElementById("typed-role");
+let roleIdx = 0;
+setInterval(() => {
+  roleIdx = (roleIdx + 1) % roles.length;
+  typedRole.textContent = roles[roleIdx];
+}, 2800);
+
+// Search listener
+searchInput.addEventListener("input", (e) => {
+  searchQuery = e.target.value;
+  renderProjects();
+});
+
+// Init
+statTotal.textContent = PROJECTS.length;
+document.getElementById("year").textContent = new Date().getFullYear();
+renderFeatured();
+renderFilters();
+renderProjects();
