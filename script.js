@@ -1,100 +1,16 @@
 // Portfolio data scraped from https://github.com/NadaHaimn
 const PROJECTS = [
   {
-    name: "Arabic Sign-to-Text (ArSL)",
-    repo: "sign-to-text",
-    url: "https://github.com/NadaHaimn/sign-to-text",
-    demo: "https://huggingface.co/spaces/NadaHaimn/arabic-sign-to-text",
-    category: "Computer Vision",
-    language: "Python / Keras",
-    featured: true,
-    description:
-      "Arabic Sign Language video-to-text deep learning system using MediaPipe landmarks, OpenCV, and TensorFlow/Keras, deployed live on Hugging Face Spaces with Gradio + FastAPI.",
-    tags: ["Computer Vision", "MediaPipe", "Keras", "Hugging Face"]
-  },
-  {
-    name: "Construction PPE Compliance Detection",
-    repo: "construction-ppe-detection",
-    url: "https://github.com/NadaHaimn/construction-ppe-detection",
-    demo: "https://construction-ppe-detection-6kow8snmwrxgx2lwdexjnd.streamlit.app/",
-    category: "Computer Vision",
-    language: "Python / PyTorch",
-    featured: true,
-    description:
-      "Fine-tuned YOLO11n across 11 construction PPE compliance and violation classes with TensorFlow Lite export, OpenCV NMS video decoding, and an interactive Streamlit web demo.",
-    tags: ["YOLO11", "TFLite", "OpenCV", "Streamlit"]
-  },
-  {
-    name: "CrewAI Product Search Agent",
-    repo: "crewai-product-search-agent",
-    url: "https://github.com/NadaHaimn/crewai-product-search-agent",
-    demo: "https://crewai-appuct-search-agent-a5uxrdfsnpq5avf6s3b8f2.streamlit.app/",
-    category: "GenAI & NLP",
-    language: "Python",
-    featured: true,
-    description:
-      "Two-agent CrewAI e-commerce product search workflow powered by Gemini 2.5 Flash and Tavily Search across regional shopping sites, with an interactive Streamlit UI.",
-    tags: ["CrewAI", "Gemini 2.5", "Tavily", "Streamlit"]
-  },
-  {
-    name: "IEEE Beni Suef AI Chatbot",
-    repo: "IEEE-AI-Chatbot",
-    url: "https://github.com/NadaHaimn/IEEE-AI-Chatbot",
-    demo: "https://huggingface.co/spaces/yousefkoriem/ieee-ai-chatbot",
-    category: "GenAI & NLP",
-    language: "Python",
-    featured: true,
-    description:
-      "Knowledge-based AI chatbot answering questions about the IEEE Beni Suef Student Branch, deployed live on Hugging Face Spaces.",
-    tags: ["Chatbot", "NLP", "Knowledge Base", "Hugging Face"]
-  },
-  {
-    name: "ECG Heartbeat Classification & Airline Delay DNN",
-    repo: "ecg-heartbeat-classification",
-    url: "https://github.com/NadaHaimn/ecg-heartbeat-classification",
-    demo: "https://ecg-heartbeat-classification-8cz2nkpywhjafwhpzn96ow.streamlit.app/",
+    name: "Diabetes Prediction App",
+    repo: "Diabetes-prediction",
+    url: "https://github.com/NadaHaimn/Diabetes-prediction",
+    demo: "https://diabetes-prediction-ij2qs6ngm98slppvqgxc2j.streamlit.app/",
     category: "Machine Learning",
     language: "Python / Notebook",
     featured: true,
     description:
-      "MIT-BIH ECG heartbeat arrhythmia classification (5 classes, SMOTE balancing, Random Forest / LinearSVC) and Airline Delay TensorFlow/Keras DNN with an interactive Streamlit waveform explorer.",
-    tags: ["Healthcare ML", "SMOTE", "Keras", "Streamlit"]
-  },
-  {
-    name: "Brain Tumor Classification",
-    repo: "Brain-tumor-classification",
-    url: "https://github.com/NadaHaimn/Brain-tumor-classification",
-    demo: "https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/",
-    category: "Computer Vision",
-    language: "Python / Notebook",
-    featured: true,
-    description:
-      "Deep learning medical imaging pipeline for classifying brain tumors from MRI scans, deployed as an interactive Streamlit web app.",
-    tags: ["Deep Learning", "Medical AI", "CNN", "Streamlit"]
-  },
-  {
-    name: "Intelligent Movie Recommendation System",
-    repo: "Movie-recommendation-system",
-    url: "https://github.com/NadaHaimn/Movie-recommendation-system",
-    demo: "https://movie-recommendation-system-cmqvvjku3p3fqfscvmwgaa.streamlit.app/",
-    category: "GenAI & NLP",
-    language: "Python / Notebook",
-    featured: true,
-    description:
-      "Content-based recommendation engine using TF-IDF vectorization, cosine similarity, and TMDb API posters/trailers, deployed as a live Streamlit app.",
-    tags: ["NLP", "TF-IDF", "Cosine Similarity", "Streamlit"]
-  },
-  {
-    name: "GA Visualizer — 10-Algorithm Suite",
-    repo: "Genetic_Algorithm",
-    url: "https://github.com/NadaHaimn/Genetic_Algorithm",
-    demo: "https://geneticalgorithm-xk2iv2cvvcv7uhkubwga4h.streamlit.app/",
-    category: "Machine Learning",
-    language: "Python",
-    featured: true,
-    description:
-      "Interactive animated visualization suite for 10 Genetic Algorithm & evolutionary optimization problems (TSP, VRP, N-Queens, Knapsack, PSO & more) on web and desktop.",
-    tags: ["Genetic Algorithms", "Optimization", "Streamlit", "Matplotlib"]
+      "End-to-end diabetes risk prediction using Logistic Regression with anomaly handling, outlier removal, EDA visualizations, and a live Streamlit web app.",
+    tags: ["Logistic Regression", "Scikit-learn", "Streamlit", "Healthcare ML"]
   },
   {
     name: "Telco Customer Churn Prediction",
@@ -109,6 +25,18 @@ const PROJECTS = [
     tags: ["Random Forest", "XGBoost", "Scikit-learn", "Streamlit"]
   },
   {
+    name: "Educational RAG Application",
+    repo: "RAG-application",
+    url: "https://github.com/NadaHaimn/RAG-application",
+    demo: "https://rag-application-9ujtjsgcefqjawi5rwyemm.streamlit.app/",
+    category: "GenAI & NLP",
+    language: "Python",
+    featured: true,
+    description:
+      "Retrieval-Augmented Generation (RAG) PDF chatbot for educational platforms grounded strictly in uploaded study materials using Gemini 2.5 Flash, LangChain, and Chroma.",
+    tags: ["RAG", "Gemini", "LangChain", "Chroma", "Streamlit"]
+  },
+  {
     name: "LLM Prompt Template Validator",
     repo: "LLM-prompt-template-validator",
     url: "https://github.com/NadaHaimn/LLM-prompt-template-validator",
@@ -121,76 +49,88 @@ const PROJECTS = [
     tags: ["LLMs", "Prompt Engineering", "Streamlit", "Tkinter"]
   },
   {
-    name: "Diabetes Prediction App",
-    repo: "Diabetes-prediction",
-    url: "https://github.com/NadaHaimn/Diabetes-prediction",
-    demo: "https://diabetes-prediction-ij2qs6ngm98slppvqgxc2j.streamlit.app/",
-    category: "Machine Learning",
+    name: "Designing LLM Apps Exercises",
+    repo: "Designing-llm-apps-exercises",
+    url: "https://github.com/NadaHaimn/Designing-llm-apps-exercises",
+    demo: null,
+    category: "GenAI & NLP",
+    language: "Jupyter Notebook",
+    featured: false,
+    description:
+      "Hands-on implementations covering prompt engineering, RAG, tool calling, AI agents, and evaluation inspired by Designing Large Language Model Applications.",
+    tags: ["LLMs", "Agents", "RAG", "Evaluation"]
+  },
+  {
+    name: "IEEE Beni Suef AI Chatbot",
+    repo: "IEEE-AI-Chatbot",
+    url: "https://github.com/NadaHaimn/IEEE-AI-Chatbot",
+    demo: "https://huggingface.co/spaces/yousefkoriem/ieee-ai-chatbot",
+    category: "GenAI & NLP",
+    language: "Python",
+    featured: true,
+    description:
+      "Knowledge-based AI chatbot answering questions about the IEEE Beni Suef Student Branch, deployed live on Hugging Face Spaces.",
+    tags: ["Chatbot", "NLP", "Knowledge Base", "Hugging Face"]
+  },
+  {
+    name: "Intelligent Movie Recommendation System",
+    repo: "Movie-recommendation-system",
+    url: "https://github.com/NadaHaimn/Movie-recommendation-system",
+    demo: "https://movie-recommendation-system-cmqvvjku3p3fqfscvmwgaa.streamlit.app/",
+    category: "GenAI & NLP",
     language: "Python / Notebook",
     featured: true,
     description:
-      "End-to-end diabetes risk prediction using Logistic Regression with anomaly handling, outlier removal, EDA visualizations, and a live Streamlit web app.",
-    tags: ["Logistic Regression", "Scikit-learn", "Streamlit", "Healthcare ML"]
+      "Content-based recommendation engine using TF-IDF vectorization, cosine similarity, and TMDb API posters/trailers, deployed as a live Streamlit app.",
+    tags: ["NLP", "TF-IDF", "Cosine Similarity", "Streamlit"]
   },
   {
-    name: "Wuzzuf Job Listings Scraper",
-    repo: "Wuzzuf-web-scraping",
-    url: "https://github.com/NadaHaimn/Wuzzuf-web-scraping",
-    demo: "https://wuzzuf-web-scraping-vankoe2pqnsywrcqh8ypt9.streamlit.app/",
-    category: "Web Scraping & CS",
-    language: "Python",
+    name: "Arabic Sign-to-Text (ArSL)",
+    repo: "sign-to-text",
+    url: "https://github.com/NadaHaimn/sign-to-text",
+    demo: "https://huggingface.co/spaces/NadaHaimn/arabic-sign-to-text",
+    category: "Computer Vision",
+    language: "Python / Keras",
     featured: true,
     description:
-      "Automated Python web scraper and interactive Streamlit app for scraping, filtering, visualizing, and exporting Wuzzuf job listings to CSV.",
-    tags: ["Web Scraping", "Python", "Streamlit", "Data Collection"]
+      "Arabic Sign Language video-to-text deep learning system using MediaPipe landmarks, OpenCV, and TensorFlow/Keras, deployed live on Hugging Face Spaces with Gradio + FastAPI.",
+    tags: ["Computer Vision", "MediaPipe", "Keras", "Hugging Face"]
   },
   {
-    name: "YallaKora Match Scraper",
-    repo: "yallakora-match-scraper",
-    url: "https://github.com/NadaHaimn/yallakora-match-scraper",
-    demo: "https://yallakora-match-scraper-yd3s3lid4e2zqz3yqpg5mr.streamlit.app/",
-    category: "Web Scraping & CS",
-    language: "Python",
-    featured: true,
-    description:
-      "Python web scraper and Streamlit app collecting football match details (teams, scores, times, championships) by date from YallaKora with Arabic-ready CSV export.",
-    tags: ["Web Scraping", "Python", "Streamlit", "CSV"]
-  },
-  {
-    name: "Eshara",
-    repo: "Eshara",
-    url: "https://github.com/NadaHaimn/Eshara",
+    name: "ArSL AST-GCN",
+    repo: "Arsl-ASTGCN",
+    url: "https://github.com/NadaHaimn/Arsl-ASTGCN",
     demo: null,
     category: "Computer Vision",
-    language: "AI / Sign Language",
-    featured: false,
-    description:
-      "Bidirectional Arabic Sign Language system combining a Conv1D + BiLSTM + Attention classifier (99.55% top-1 accuracy on 112 KArSL-502 signs), mT5 LoRA translation, and a WebGL 3D signing avatar.",
-    tags: ["Sign Language", "PyTorch", "LoRA", "Accessibility"]
-  },
-  {
-    name: "Educational RAG Application",
-    repo: "RAG-application",
-    url: "https://github.com/NadaHaimn/RAG-application",
-    demo: null,
-    category: "GenAI & NLP",
     language: "Python",
     featured: false,
     description:
-      "Retrieval-Augmented Generation (RAG) pipeline for educational platforms that grounds answers strictly in uploaded study materials using Gemini and Cohere.",
-    tags: ["RAG", "Gemini", "Cohere", "LLMs", "EdTech"]
+      "Arabic Sign Language recognition research implementation leveraging Attention-based Spatial-Temporal Graph Convolutional Networks (AST-GCN).",
+    tags: ["Deep Learning", "GCN", "Sign Language", "Computer Vision"]
   },
   {
-    name: "Tarjman",
-    repo: "Tarjman",
-    url: "https://github.com/NadaHaimn/Tarjman",
+    name: "Inkjet Print Fault Troubleshooter",
+    repo: "injekt_troubleshooter_app",
+    url: "https://github.com/NadaHaimn/injekt_troubleshooter_app",
     demo: null,
-    category: "Backend & Tools",
+    category: "Computer Vision",
     language: "Python",
     featured: false,
     description:
-      "AI video dubbing pipeline supporting 15+ languages with Whisper speech-to-text, Pyannote speaker diarization, Coqui XTTS voice cloning, and Wav2Lip lip-syncing.",
-    tags: ["Python", "Whisper", "Voice Cloning", "Wav2Lip"]
+      "AI-powered system using Transfer Learning to detect and diagnose inkjet printing faults from output images and suggest root causes and fixes.",
+    tags: ["Transfer Learning", "Computer Vision", "Diagnostics"]
+  },
+  {
+    name: "Brain Tumor Classification",
+    repo: "Brain-tumor-classification",
+    url: "https://github.com/NadaHaimn/Brain-tumor-classification",
+    demo: "https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/",
+    category: "Computer Vision",
+    language: "Python / Notebook",
+    featured: true,
+    description:
+      "Deep learning medical imaging pipeline for classifying brain tumors from MRI scans, deployed as an interactive Streamlit web app.",
+    tags: ["Deep Learning", "Medical AI", "CNN", "Streamlit"]
   },
   {
     name: "Text-to-Avatar",
@@ -203,18 +143,6 @@ const PROJECTS = [
     description:
       "Web-based text-to-avatar interface for translating text into visual avatar animations.",
     tags: ["JavaScript", "Avatar", "Accessibility"]
-  },
-  {
-    name: "Designing LLM Apps Exercises",
-    repo: "Designing-llm-apps-exercises",
-    url: "https://github.com/NadaHaimn/Designing-llm-apps-exercises",
-    demo: null,
-    category: "GenAI & NLP",
-    language: "Jupyter Notebook",
-    featured: false,
-    description:
-      "Hands-on implementations covering prompt engineering, RAG, tool calling, AI agents, and evaluation inspired by Designing Large Language Model Applications.",
-    tags: ["LLMs", "Agents", "RAG", "Evaluation"]
   },
   {
     name: "Image Filter Desktop App",
@@ -241,42 +169,6 @@ const PROJECTS = [
     tags: ["Classification", "Healthcare ML", "Scikit-learn"]
   },
   {
-    name: "Inkjet Print Fault Troubleshooter",
-    repo: "injekt_troubleshooter_app",
-    url: "https://github.com/NadaHaimn/injekt_troubleshooter_app",
-    demo: null,
-    category: "Computer Vision",
-    language: "Python",
-    featured: false,
-    description:
-      "AI-powered system using Transfer Learning to detect and diagnose inkjet printing faults from output images and suggest root causes and fixes.",
-    tags: ["Transfer Learning", "Computer Vision", "Diagnostics"]
-  },
-  {
-    name: "ArSL AST-GCN",
-    repo: "Arsl-ASTGCN",
-    url: "https://github.com/NadaHaimn/Arsl-ASTGCN",
-    demo: null,
-    category: "Computer Vision",
-    language: "Python",
-    featured: false,
-    description:
-      "Arabic Sign Language recognition research implementation leveraging Attention-based Spatial-Temporal Graph Convolutional Networks (AST-GCN).",
-    tags: ["Deep Learning", "GCN", "Sign Language", "Computer Vision"]
-  },
-  {
-    name: "FastAPI Social Media REST API",
-    repo: "Fastapi-social-media-app",
-    url: "https://github.com/NadaHaimn/Fastapi-social-media-app",
-    demo: null,
-    category: "Backend & Tools",
-    language: "Python",
-    featured: false,
-    description:
-      "RESTful social media backend built with FastAPI supporting user accounts, authentication, post CRUD operations, and voting.",
-    tags: ["FastAPI", "REST API", "PostgreSQL", "Backend"]
-  },
-  {
     name: "Neural Network From Scratch",
     repo: "NN-From-scratch",
     url: "https://github.com/NadaHaimn/NN-From-scratch",
@@ -299,6 +191,114 @@ const PROJECTS = [
     description:
       "Clean implementation of linear regression using Python and gradient descent from scratch.",
     tags: ["Machine Learning", "Gradient Descent", "Python"]
+  },
+  {
+    name: "GA Visualizer — 10-Algorithm Suite",
+    repo: "Genetic_Algorithm",
+    url: "https://github.com/NadaHaimn/Genetic_Algorithm",
+    demo: "https://geneticalgorithm-xk2iv2cvvcv7uhkubwga4h.streamlit.app/",
+    category: "Machine Learning",
+    language: "Python",
+    featured: true,
+    description:
+      "Interactive animated visualization suite for 10 Genetic Algorithm & evolutionary optimization problems (TSP, VRP, N-Queens, Knapsack, PSO & more) on web and desktop.",
+    tags: ["Genetic Algorithms", "Optimization", "Streamlit", "Matplotlib"]
+  },
+  {
+    name: "FastAPI Social Media REST API",
+    repo: "Fastapi-social-media-app",
+    url: "https://github.com/NadaHaimn/Fastapi-social-media-app",
+    demo: null,
+    category: "Backend & Tools",
+    language: "Python",
+    featured: false,
+    description:
+      "RESTful social media backend built with FastAPI supporting user accounts, authentication, post CRUD operations, and voting.",
+    tags: ["FastAPI", "REST API", "PostgreSQL", "Backend"]
+  },
+  {
+    name: "Tarjman",
+    repo: "Tarjman",
+    url: "https://github.com/NadaHaimn/Tarjman",
+    demo: null,
+    category: "Backend & Tools",
+    language: "Python",
+    featured: false,
+    description:
+      "Python translation and language assistance project focused on accessible communication.",
+    tags: ["Python", "Translation", "Accessibility"]
+  },
+  {
+    name: "Eshara — Arabic Sign Language AI",
+    repo: "Eshara",
+    url: "https://github.com/NadaHaimn/Eshara",
+    demo: "https://huggingface.co/spaces/NadaHaimn/eshara-arsl",
+    category: "Computer Vision",
+    language: "Python / Gradio",
+    featured: true,
+    description:
+      "Bidirectional Arabic Sign Language (ArSL) system with MediaPipe pose/hand keypoint extraction, mT5-LoRA gloss-to-Arabic translation, and a live Gradio HF Space.",
+    tags: ["Sign Language", "MediaPipe", "mT5-LoRA", "Hugging Face"]
+  },
+  {
+    name: "Construction PPE Detection (YOLO11)",
+    repo: "construction-ppe-detection",
+    url: "https://github.com/NadaHaimn/construction-ppe-detection",
+    demo: null,
+    category: "Computer Vision",
+    language: "Python / YOLO11",
+    featured: false,
+    description:
+      "Fine-tuned YOLO11n model detecting 11 construction PPE & safety violation classes with TFLite edge video decoding (NMS) and a Streamlit web interface.",
+    tags: ["YOLO11", "TFLite", "OpenCV", "Computer Vision"]
+  },
+  {
+    name: "CrewAI Product Search Agent",
+    repo: "crewai-product-search-agent",
+    url: "https://github.com/NadaHaimn/crewai-product-search-agent",
+    demo: null,
+    category: "GenAI & NLP",
+    language: "Python",
+    featured: false,
+    description:
+      "Multi-agent e-commerce product search workflow powered by CrewAI, Gemini 2.5 Flash, Tavily Search, and a Streamlit UI.",
+    tags: ["CrewAI", "Agents", "Gemini", "Tavily"]
+  },
+  {
+    name: "ECG Heartbeat & Airline Delay DL",
+    repo: "ecg-heartbeat-classification",
+    url: "https://github.com/NadaHaimn/ecg-heartbeat-classification",
+    demo: null,
+    category: "Machine Learning",
+    language: "Python / Keras",
+    featured: false,
+    description:
+      "MIT-BIH ECG heartbeat arrhythmia classifier with a Streamlit waveform explorer alongside a Keras Airline Delay multi-class DNN.",
+    tags: ["Healthcare ML", "ECG", "Keras", "Streamlit"]
+  },
+  {
+    name: "YallaKora Match Scraper",
+    repo: "yallakora-match-scraper",
+    url: "https://github.com/NadaHaimn/yallakora-match-scraper",
+    demo: "https://yallakora-match-scraper-yd3s3lid4e2zqz3yqpg5mr.streamlit.app/",
+    category: "Web Scraping & CS",
+    language: "Python",
+    featured: true,
+    description:
+      "Python web scraper and Streamlit app collecting football match details (teams, scores, times, championships) by date from YallaKora with Arabic-ready CSV export.",
+    tags: ["Web Scraping", "Python", "Streamlit", "CSV"]
+  },
+  {
+    name: "Wuzzuf Job Listings Scraper",
+    repo: "Wuzzuf-web-scraping",
+    url: "https://github.com/NadaHaimn/Wuzzuf-web-scraping",
+    demo: "https://wuzzuf-web-scraping-vankoe2pqnsywrcqh8ypt9.streamlit.app/",
+    category: "Web Scraping & CS",
+    language: "Python",
+    featured: true,
+    description:
+      "Automated Python web scraper and interactive Streamlit app for scraping, filtering, visualizing, and exporting Wuzzuf job listings to CSV.",
+    tags: ["Web Scraping", "Python", "Streamlit", "Data Collection"]
   },
   {
     name: "LeetCode Problem Solving",
